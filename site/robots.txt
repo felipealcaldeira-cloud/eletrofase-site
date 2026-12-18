@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /carrinho/
+
+Sitemap: https://eletrofasemg.com.br/sitemap.xml
